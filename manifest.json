@@ -9,7 +9,8 @@
     },
     "email": {
       "required": false,
-      "description": "Email address of your 17track.net account (unofficial mode). Set EITHER email+password OR api_token, never both."
+      "description": "Email address of your 17track.net account (unofficial mode). Set EITHER email+password OR api_token, never both.",
+      "secret": false
     },
     "password": {
       "required": false,
